@@ -1,0 +1,6 @@
+{
+  "name": "AI Explainer Article Generator",
+  "description": "An interactive explainer generator that converts complex topics into clear, engaging, easy-to-understand articles tailored for different audiences, featuring interactive quizzes, direct PDF export, simulated infographic representations, study notes, and multi-platform social media summaries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
